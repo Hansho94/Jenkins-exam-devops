@@ -91,7 +91,7 @@ pipeline {
         }
         stage('Deploy Prod') {
             when {
-                branch 'main'
+                branch 'master'
             }
             steps {
                 input message: 'Déployer en production ?', ok: 'Deploy'
